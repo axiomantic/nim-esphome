@@ -1,4 +1,25 @@
-# Nim cache and binaries
+# Default: ignore all dotfiles and dotdirectories
+.*
+
+# Explicit dotfile opt-ins (tracked template standards)
+!.gitignore
+!.editorconfig
+!.envrc
+!.pre-commit-config.yaml
+!.copier-answers.yml
+!.github/
+!.momus.yaml
+
+# Swarm ceremony and transient files
+garden.toml
+garden-swarm.json
+garden-prompts.md
+implementation_plan.md
+understanding.md
+audit_report.md
+adversarial_code_review_plan.md
+
+# Build caches & binaries
 nimcache/
 .cache/
 *.exe
@@ -12,6 +33,14 @@ nimcache/
 !.github/**/*.json
 tests/test_*
 !tests/test_*.nim
+*.dll
+*.so
+*.dylib
+nimblecache/
+.nimble/
+htmldocs/
+*.swp
+justfile.local
 
 # Python / ESPHome
 __pycache__/
