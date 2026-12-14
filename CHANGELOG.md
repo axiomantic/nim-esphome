@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- Updated Polyform repository template from `v0.8.1` to `v0.9.0`, migrating dependency automation to Renovate-only (`.github/renovate.json` with `rangeStrategy: "update-lockfile"` and `.github/workflows/renovate-verify.yml`, removing `.github/dependabot.yml` and `.github/workflows/dependabot-verify.yml`).
 - Updated Polyform repository template from `v0.2.2` to `v0.8.1`, adding bounded wall-clock test execution (`runSuite` with portable `scripts/bounded_run.nim` fallback), bundled `just test-fast`, cross-workspace `ccache` / `-ffile-prefix-map` caching (`config.nims`, `.envrc`), `scripts/build_c_archive.py`, `scripts/onboard.py`, `scripts/protect_repo.py`, `.github/rulesets/main-protection.json`, and non-blocking Nimony compatibility checks.
 
 ## [0.5.1] - 2026-10-31
