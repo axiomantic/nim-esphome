@@ -76,11 +76,19 @@ Before committing changes:
 - **The justfile is the canonical command surface:** `nimble` is an implementation detail. Add new dev workflows as `just` recipes, not as ad-hoc shell commands in README.
 
 ```bash
-# Run all unit tests (bounded)
-just test
+# Install dependencies
+just setup
 
-# Verify embedded C++ code generation
+# Run all unit tests (bounded) or fast bundled unit tests
+just test
+just test-fast
+
+# Verify embedded C++ code generation for ESP32 target
 nimble check_cpp
+
+# Lint and auto-format
+just lint
+just fmt
 
 # Build documentation if modified
 nimble docs
